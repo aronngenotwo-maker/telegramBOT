@@ -1,0 +1,1 @@
+"""Telegram subscription bot package."""
